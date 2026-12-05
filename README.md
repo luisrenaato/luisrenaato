@@ -2,15 +2,11 @@
 
 Estudante de Engenharia de Software na Unifan e desenvolvedor em formação, em Goiânia (GO). Trabalho com software na Câmara Municipal de Goiânia (GSOF/DTIN) e construo projetos próprios que juntam programação, dados e impacto social.
 
----
-
 ## 📋 Sobre mim
 
 Estou no 2º período de Engenharia de Software na Unifan. Na Câmara Municipal de Goiânia, atuo na Gerência de Software (GSOF/DTIN), com suporte, documentação e sistemas como o SUAP — e foi lá que escrevi o Manual de Redes Sociais da GSOF.
 
 Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a Grão**, software para organizar a captação de doações de alimentos com transparência; o **BoviTech**, dashboard de dados de uma pesquisa sobre bovinos; e o **Synth — Libras ao Vivo**, que reconhece o alfabeto de Libras pela câmera. Também participo de hackathons — entre eles, o NASA Space Apps Challenge Goiânia, onde minha equipe criou o **Rookie Rocket** 🚀, um jogo de montar e lançar foguetes.
-
----
 
 ## 💻 Linguagens & Ferramentas
 
@@ -29,8 +25,6 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva, visualização de dados e o SUAP.
 
----
-
 ## 🎯 Foco atual
 
 🎓 **Faculdade** — Engenharia de Software na Unifan (2º período)
@@ -40,8 +34,6 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 🌱 **Projeto próprio** — Grão a Grão: captação de doações de alimentos com transparência
 
 📚 **Estudos** — Dados, estatística e inteligência artificial
-
----
 
 ## 🌐 Contato
 
@@ -57,14 +49,8 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
   </a>
 </p>
 
----
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
-  </picture>
+  <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
 </p>
 
 <p align="center">
