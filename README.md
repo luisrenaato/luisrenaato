@@ -53,10 +53,6 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 ## 🌐 Contato
 
-| Canal | Link |
-|---|---|
-| LinkedIn | [luis-renato-silva-fernandes](https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/) |
-| Instagram | [@luisrenaato](https://www.instagram.com/luisrenaato/) |
-| GitHub | [github.com/luisrenaato](https://github.com/luisrenaato) |
+<a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="30" alt="LinkedIn"></a> <a href="https://www.instagram.com/luisrenaato/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/instagram.svg" width="30" alt="Instagram"></a> <a href="https://github.com/luisrenaato"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub"></a>
 
 "Transformando aprendizado em projetos."
