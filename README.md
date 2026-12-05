@@ -2,7 +2,7 @@
 
 Estudante de Engenharia de Software na Unifan e desenvolvedor em formação, em Goiânia (GO). Trabalho com software na Câmara Municipal de Goiânia (GSOF/DTIN) e construo projetos próprios que juntam programação, dados e impacto social.
 
-![JavaScript](https://img.shields.io/badge/JavaScript--F7DF1E?style=flat&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java--ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python--3776AB?style=flat&logo=python&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-luisrenaato-181717?style=flat&logo=github&logoColor=white)
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"></a> <a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="30" alt="Java"></a> <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" alt="Python"></a> <a href="https://github.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub"></a>
 
 ## 📋 Sobre mim
 
