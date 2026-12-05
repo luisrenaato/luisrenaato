@@ -1,8 +1,8 @@
-# 👋 Luis Renato Silva Fernandes
+# 👨🏻‍💻 Luis Renato Silva Fernandes
 
 Estudante de Engenharia de Software na Unifan e desenvolvedor em formação, em Goiânia (GO). Trabalho com software na Câmara Municipal de Goiânia (GSOF/DTIN) e construo projetos próprios que juntam programação, dados e impacto social.
 
-<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"></a> <a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="30" alt="Java"></a> <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" alt="Python"></a> <a href="https://github.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub"></a>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"></a> <a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"></a> <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"></a> <a href="https://github.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"></a>
 
 ## 📋 Sobre mim
 
@@ -53,6 +53,16 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 ## 🌐 Contato
 
-<a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="30" alt="LinkedIn"></a> <a href="https://www.instagram.com/luisrenaato/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/instagram.svg" width="30" alt="Instagram"></a> <a href="https://github.com/luisrenaato"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub"></a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/luisrenaato/">
+    <img src="https://img.shields.io/badge/Instagram-1E2A78?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/luisrenaato">
+    <img src="https://img.shields.io/badge/GitHub-151B2D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 "Transformando aprendizado em projetos."
