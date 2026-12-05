@@ -12,46 +12,6 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 ---
 
-## 🕹️ Projetos em destaque
-
-### 🌾 [Grão a Grão](https://github.com/luisrenaato/grao-a-grao)
-
-Site do projeto que organiza a captação de doações de alimentos com transparência e rastreabilidade.
-
-**HTML • CSS • JavaScript**
-
-### 🐄 [BoviTech](https://github.com/luisrenaato/BoviTech)
-
-Dashboard que lê uma planilha do Google Sheets e mostra gráficos, filtros e um laboratório estatístico de uma pesquisa sobre bovinos.
-
-**JavaScript • Chart.js • Google Sheets**
-
-### 🤟 [Synth — Libras ao Vivo](https://github.com/luisrenaato/Synth)
-
-Reconhece o alfabeto manual de Libras pela câmera, mostra a letra e a fala em voz alta.
-
-**JavaScript • MediaPipe Hands**
-
-### 🐂 [Santo Rebanho](https://github.com/luisrenaato/Santo-Rebanho-)
-
-Simulador 3D em primeira pessoa das missões de reprodução bovina (PIV, IATF e TE).
-
-**JavaScript • Three.js**
-
-### 🌙 [ARTEMIS](https://github.com/luisrenaato/ARTEMIS)
-
-Navegador 3D de locais de pouso lunar, com cálculo de horizonte e visibilidade do Sol e da Terra.
-
-**JavaScript • Three.js**
-
-### ❓ [Quiz](https://github.com/luisrenaato/Quiz)
-
-Quiz de console com 15 questões de Java, feito para a disciplina de Algoritmos e Linguagem de Programação II.
-
-**Java**
-
----
-
 ## 💻 Linguagens & Ferramentas
 
 <p align="left">
@@ -100,7 +60,11 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
+  </picture>
 </p>
 
 <p align="center">
