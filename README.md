@@ -53,7 +53,7 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 ## 🌐 Contato
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -65,4 +65,6 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
   </a>
 </p>
 
-"Transformando aprendizado em projetos."
+"![Animação da cobrinha comendo o calendário de contribuições do GitHub](https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/github-contribution-grid-snake.svg)
+
+"Transformando aprendizado em projetos.""
