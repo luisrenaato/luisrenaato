@@ -60,5 +60,13 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 ---
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
+  </picture>
+</p>
+
+<p align="center">
   <i>"Transformando aprendizado em projetos."</i>
 </p>
