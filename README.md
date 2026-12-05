@@ -60,11 +60,19 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 ---
 
 <p align="center">
+  <strong>🕹️ INSERT COIN — APERTE START 🕹️</strong>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg">
     <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
   </picture>
+</p>
+
+<p align="center">
+  <i>O Pac-Man devora as minhas contribuições do ano — Blinky, Pinky, Inky e Clyde que lutem. 👻</i>
 </p>
 
 <p align="center">
