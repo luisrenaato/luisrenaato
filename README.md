@@ -31,10 +31,10 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
 
 | Área | Itens |
 |---|---|
-| Linguagens | JavaScript, Java, Python, C, Prolog |
-| Web | HTML, CSS, Chart.js, Three.js |
-| Dados | Google Sheets, estatística descritiva, visualização de dados |
-| Ferramentas | Git, GitHub, VS Code, SUAP |
+| Linguagens | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18"> JavaScript, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="18"> Java, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18"> Python, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="18"> C, Prolog |
+| Web | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="18"> HTML, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18"> CSS, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chartjs/chartjs-original.svg" width="18"> Chart.js, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="18"> Three.js |
+| Dados | <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/googlesheets.svg" width="18"> Google Sheets, estatística descritiva, visualização de dados |
+| Ferramentas | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="18"> Git, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="18"> GitHub, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="18"> VS Code, SUAP |
 
 
 ---
