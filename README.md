@@ -19,7 +19,7 @@ Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a G
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40px" title="HTML" alt="HTML"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40px" title="CSS" alt="CSS"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40px" title="Git" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40px" title="GitHub" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/github/white" width="40px" title="GitHub" alt="GitHub"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40px" title="VS Code" alt="VS Code"/>
 </p>
 
