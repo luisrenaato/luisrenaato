@@ -41,7 +41,7 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
   <a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="50"/>
   </a>
-  <a href="https://www.instagram.com/luisrenaato/">
+  <a href="https://www.instagram.com/luisrenaatodev/">
     <img src="https://img.shields.io/badge/Instagram-1E2A78?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="50"/>
   </a>
   <a href="https://github.com/luisrenaato">
