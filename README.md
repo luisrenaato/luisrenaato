@@ -50,7 +50,7 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/luisrenaato/luisrenaato/output/pacman-contribution-graph-dark.svg" alt="Animação do Pac-Man comendo o calendário de contribuições do GitHub">
+  <img src="assets/arvore.svg" alt="Árvore de Natal 3D em ASCII girando, feita de caracteres">
 </p>
 
 <p align="center">
