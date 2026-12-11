@@ -50,7 +50,7 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 </p>
 
 <p align="center">
-  <img src="assets/arvore.svg" width="100%" alt="Árvore de Natal 3D em ASCII girando, feita de caracteres">
+  <img src="assets/arvore-transparente.svg" width="100%" alt="Árvore de Natal 3D em ASCII girando, feita de caracteres">
 </p>
 
 <p align="center">
