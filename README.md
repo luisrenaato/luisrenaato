@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/header.svg?v=26" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=27" width="100%" alt="Luis Renato — software, produto e design">
 </p>
-
-<h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
 
 <p align="center">
   Produto, front-end e design — construo projetos que resolvem problema de verdade, da ideia à entrega funcionando.<br>
@@ -59,7 +57,7 @@ Plataforma de estudos de programação com trilha, exercícios, flashcards e o C
 </p>
 
 <p align="center">
-  <img src="assets/foguete-ascii.gif?v=26" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
+  <img src="assets/foguete-ascii.gif?v=27" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
 </p>
 
 <p align="center"><i>"Transformando aprendizado em projetos."</i></p>
