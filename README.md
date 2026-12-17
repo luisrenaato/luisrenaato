@@ -2,22 +2,21 @@
   <img src="assets/header.svg" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
-<table>
-  <tr>
-    <td width="72%" valign="top">
+<h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
 
-# 👨🏻‍💻 Luis Renato Silva Fernandes
+<p align="center">
+  Estudante de <b>Engenharia de Software</b> na Unifan, em Goiânia (GO).<br>
+  Trabalho com software na <b>Câmara Municipal de Goiânia (GSOF/DTIN)</b> e construo projetos<br>
+  que juntam código, produto, design e impacto social.
+</p>
 
-Estudante de Engenharia de Software na Unifan, em Goiânia (GO). Trabalho com software na Câmara Municipal de Goiânia (GSOF/DTIN) e construo projetos que juntam código, produto, design e impacto social.
+<p align="center">
+  🚀 <b>1º lugar no NASA Space Apps Goiânia</b> com a <b>Rookie Rocket</b> — Global Nominee, aguardando a etapa global.
+</p>
 
-🚀 **1º lugar no NASA Space Apps Goiânia** com a **Rookie Rocket**, Global Nominee aguardando a etapa global.
-
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/luis-pixel.webp" width="190" alt="Luis Renato em pixel art">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://luisrenaato.github.io/Portifolio/assets/luis-pixel.webp" width="210" alt="Luis Renato em pixel art">
+</p>
 
 <p align="center">
   <a href="https://luisrenaato.github.io/Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" height="50"></a>
@@ -27,54 +26,76 @@ Estudante de Engenharia de Software na Unifan, em Goiânia (GO). Trabalho com so
   <a href="https://github.com/luisrenaato"><img src="https://img.shields.io/badge/GitHub-151B2D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="50"></a>
 </p>
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## 📋 Sobre mim
 
 Estou no 2º período de Engenharia de Software na Unifan. Na Câmara Municipal de Goiânia, atuo na Gerência de Software (GSOF/DTIN), com suporte, documentação e sistemas como o SUAP — e foi lá que escrevi o Manual de Redes Sociais da GSOF.
 
 Meu foco hoje é **produto, front-end e design**, sem deixar o código de lado: entender o problema, desenhar a experiência e entregar funcionando.
 
+- 🎓 **Faculdade** — Engenharia de Software na Unifan (2º período)
+- 💼 **Trabalho** — Software na GSOF/DTIN da Câmara Municipal de Goiânia
+- 🚀 **Destaque** — Rookie Rocket aguardando a etapa global do NASA Space Apps
+- 📚 **Estudos** — Base de programação, dados e inteligência artificial
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## 🚀 Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/rookie-real.webp" width="100%" alt="Rookie Rocket">
-      <h3>🚀 Rookie Rocket</h3>
-      <p>Jogo de planejamento de missão espacial: aprender design de missão tentando sobreviver a ela. <b>1º lugar no NASA Space Apps Goiânia</b> e Global Nominee, aguardando a etapa global.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/grao-real.webp" width="100%" alt="Grão a Grão">
-      <h3>🌱 Grão a Grão</h3>
-      <p>Software para organizar a captação de doações de alimentos e dar transparência à cadeia de doação, voltado a orfanatos e lares de idosos.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/synth-camera.webp" width="100%" alt="Synth — Libras ao Vivo">
-      <h3>🤟 Synth — Libras ao Vivo</h3>
-      <p>Reconhecimento do alfabeto de Libras pela câmera, com as 27 letras (A–Z + Ç), poses estáticas e letras de movimento.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/bovitech-real.webp" width="100%" alt="BoviTech">
-      <h3>🐄 BoviTech</h3>
-      <p>Dashboard de dados de pesquisa bovina: formulário, planilha e painel visual para acompanhar o rebanho.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://luisrenaato.github.io/Portifolio/assets/covil-real.webp" width="100%" alt="Covil Dev">
-      <h3>👹 Covil Dev</h3>
-      <p>Plataforma de estudos de programação com trilha, exercícios, flashcards e o Caco, agente de IA do covil.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Foco atual</h3>
-      <p>🎓 <b>Faculdade</b> — Engenharia de Software na Unifan (2º período)</p>
-      <p>💼 <b>Trabalho</b> — Software na GSOF/DTIN da Câmara Municipal de Goiânia</p>
-      <p>🚀 <b>Destaque</b> — Rookie Rocket aguardando a etapa global do NASA Space Apps</p>
-      <p>📚 <b>Estudos</b> — Base de programação, dados e inteligência artificial</p>
-    </td>
-  </tr>
-</table>
+### 01 · Rookie Rocket
+
+<img align="left" src="https://luisrenaato.github.io/Portifolio/assets/rookie-real.webp" width="430" alt="Rookie Rocket">
+
+Jogo de planejamento de missão espacial: aprender design de missão tentando sobreviver a ela.
+
+**1º lugar no NASA Space Apps Goiânia** e Global Nominee, aguardando a etapa global.
+
+`NASA Space Apps` · `game design` · `produto`
+
+<br clear="left">
+
+### 02 · Grão a Grão
+
+<img align="left" src="https://luisrenaato.github.io/Portifolio/assets/grao-real.webp" width="430" alt="Grão a Grão">
+
+Software para organizar a captação de doações de alimentos e dar transparência à cadeia de doação, voltado a orfanatos e lares de idosos.
+
+`impacto social` · `web` · `transparência`
+
+<br clear="left">
+
+### 03 · Synth — Libras ao Vivo
+
+<img align="left" src="https://luisrenaato.github.io/Portifolio/assets/synth-camera.webp" width="430" alt="Synth — Libras ao Vivo">
+
+Reconhecimento do alfabeto de Libras pela câmera, com as 27 letras (A–Z + Ç), poses estáticas e letras de movimento.
+
+`visão computacional` · `acessibilidade` · `IA`
+
+<br clear="left">
+
+### 04 · BoviTech
+
+<img align="left" src="https://luisrenaato.github.io/Portifolio/assets/bovitech-real.webp" width="430" alt="BoviTech">
+
+Dashboard de dados de pesquisa bovina: formulário, planilha e painel visual para acompanhar o rebanho.
+
+`dashboard` · `dados` · `visualização`
+
+<br clear="left">
+
+### 05 · Covil Dev
+
+<img align="left" src="https://luisrenaato.github.io/Portifolio/assets/covil-real.webp" width="430" alt="Covil Dev">
+
+Plataforma de estudos de programação com trilha, exercícios, flashcards e o Caco, agente de IA do covil.
+
+`educação` · `front-end` · `agente de IA`
+
+<br clear="left">
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 💻 Linguagens & Ferramentas
 
