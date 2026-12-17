@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=18" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=19" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
@@ -52,6 +52,34 @@ Sou o Luis, de Goiânia, no 2º período de Engenharia de Software. Meu forte é
   <img src="https://cdn.simpleicons.org/github/white" width="40px" title="GitHub" alt="GitHub"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40px" title="VS Code" alt="VS Code"/>
 </p>
+
+## 🎧 Repertório
+
+Meu olhar de produto também vem do que consumo e pratico fora da tela. Não é enfeite: é repertório — aparece na identidade, no ritmo e no cuidado visual de cada projeto.
+
+- **Música** — MPB e pop: Rita Lee, Liniker, Marina Sena, Flora Matos, Ebony e Majis. Experimental: Charli XCX, Arca e Björk. Metal: Black Sabbath, Pantera, Rammstein e Slipknot. E jazz, sempre.
+- **Cena e corpo** — teatro, canto e waacking.
+- **Visual** — desenho, pintura e grafite; estética cyber azul, clima Lain/Y2K e a luz calma de *Sky: Filhos da Luz*.
+
+```text
+                                                *
+                                      .                    *
+                                                ▄█▄
+                                               █████
+                                              ██   ██
+                                              █  ◯  █
+                                              █     █
+                                              █ LR® █
+                                             ▄█     █▄
+                                            ███     ███
+                                           ████     ████
+                                          ▀▀▀█     █▀▀▀
+                                              ▀█████▀
+                                                ███
+                                               ▀███▀
+                                                ~~~
+                                               ~   ~
+```
 
 <p align="center">
   <img src="assets/arvore-transparente.svg" width="100%" alt="Árvore de Natal 3D em ASCII girando, feita de caracteres">
