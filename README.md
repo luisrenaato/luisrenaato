@@ -6,7 +6,7 @@ Estudante de Engenharia de Software na Unifan e desenvolvedor em formação, em 
 
 Estou no 2º período de Engenharia de Software na Unifan. Na Câmara Municipal de Goiânia, atuo na Gerência de Software (GSOF/DTIN), com suporte, documentação e sistemas como o SUAP — e foi lá que escrevi o Manual de Redes Sociais da GSOF.
 
-Fora da sala de aula e do trabalho, desenvolvo projetos próprios: o **Grão a Grão**, software para organizar a captação de doações de alimentos com transparência; o **BoviTech**, dashboard de dados de uma pesquisa sobre bovinos; e o **Synth — Libras ao Vivo**, que reconhece o alfabeto de Libras pela câmera. Também participo de hackathons — entre eles, o NASA Space Apps Challenge Goiânia, onde minha equipe criou o **Rookie Rocket** 🚀, um jogo de montar e lançar foguetes.
+Fora da sala de aula e do trabalho, desenvolvo projetos próprios e participo de hackathons. No NASA Space Apps Challenge, minha equipe criou o **Rookie Rocket** 🚀, jogo de planejamento de missão espacial — 1º lugar em Goiânia e Global Nominee, aguardando a etapa global. Também construo o **Grão a Grão**, software para organizar a captação de doações de alimentos com transparência; o **BoviTech**, dashboard de dados de uma pesquisa sobre bovinos; e o **Synth — Libras ao Vivo**, que reconhece o alfabeto de Libras pela câmera.
 
 ## 💻 Linguagens & Ferramentas
 
@@ -31,13 +31,16 @@ Também trabalho com Chart.js, Three.js, Google Sheets, estatística descritiva,
 
 💼 **Trabalho** — Software na GSOF/DTIN da Câmara Municipal de Goiânia
 
-🌱 **Projeto próprio** — Grão a Grão: captação de doações de alimentos com transparência
+🚀 **Projeto em destaque** — Rookie Rocket: 1º lugar no NASA Space Apps Goiânia, aguardando a etapa global
 
 📚 **Estudos** — Dados, estatística e inteligência artificial
 
 ## 🌐 Contato
 
 <p align="center">
+  <a href="https://luisrenaato.github.io/Portifolio/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" height="50"/>
+  </a>
   <a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="50"/>
   </a>
