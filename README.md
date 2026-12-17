@@ -5,8 +5,8 @@
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
 
 <p align="center">
-  Engenharia de Software na Unifan · software na Câmara de Goiânia (GSOF/DTIN)<br>
-  Produto, front-end e design — entender o problema, desenhar a experiência, entregar funcionando.
+  Produto, front-end e design — construo projetos que resolvem problema de verdade, da ideia à entrega funcionando.<br>
+  2º período de Engenharia de Software · projetos voltados à sociedade · GSOF/Câmara de Goiânia
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 📋 Sobre mim
 
-2º período de Engenharia de Software. Na GSOF/DTIN trabalho com suporte, documentação e sistemas como o SUAP — lá escrevi o Manual de Redes Sociais da GSOF e construí a página dos 37 vereadores.
+Sou o Luis, de Goiânia, no 2º período de Engenharia de Software. Meu forte é produto: entender o problema, desenhar a experiência e entregar funcionando — front-end e design são onde eu mais me reconheço. Meus projetos nascem voltados à sociedade: doação de alimentos, acessibilidade em Libras, estudos de programação e até missão espacial em jogo. No dia a dia, também atuo com software na GSOF/DTIN da Câmara de Goiânia.
 
 ## 🚀 Projetos
 
