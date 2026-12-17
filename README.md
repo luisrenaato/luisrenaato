@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=19" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=20" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
@@ -82,7 +82,7 @@ Meu olhar de produto também vem do que consumo e pratico fora da tela. Não é 
 ```
 
 <p align="center">
-  <img src="assets/arvore-transparente.svg" width="100%" alt="Árvore de Natal 3D em ASCII girando, feita de caracteres">
+  <img src="assets/foguete.svg?v=20" width="100%" alt="Foguete LR 3D em voo entre estrelas">
 </p>
 
 <p align="center"><i>"Transformando aprendizado em projetos."</i></p>
