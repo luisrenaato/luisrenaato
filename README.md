@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=17" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=18" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
