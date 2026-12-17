@@ -10,10 +10,6 @@
 </p>
 
 <p align="center">
-  🚀 <b>1º lugar no NASA Space Apps Goiânia</b> com a <b>Rookie Rocket</b> — Global Nominee, aguardando a etapa global.
-</p>
-
-<p align="center">
   <a href="https://luisrenaato.github.io/Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" height="50"></a>
   <a href="https://www.linkedin.com/in/luis-renato-silva-fernandes-188299427/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="50"></a>
   <a href="mailto:luisrenaatodev@gmail.com"><img src="https://img.shields.io/badge/E--mail-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" height="50"></a>

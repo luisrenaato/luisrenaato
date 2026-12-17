@@ -1,15 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Luis Renato — software, produto e design">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Luis Renato — software, produto e design">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0b1e3f"/>
-      <stop offset="1" stop-color="#123a7d"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071631"/><stop offset=".55" stop-color="#0b2a5e"/><stop offset="1" stop-color="#0a4ea3"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="340" rx="26"/></clipPath>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-  <rect x="0" y="352" width="1200" height="8" fill="#2f7bff"/>
-  <text x="80" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" letter-spacing="4" fill="#8fc1ff">&lt;oi, eu sou /&gt;</text>
-  <text x="76" y="196" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#ffffff">Luis Renato</text>
-  <text x="80" y="258" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="600" fill="#cfe4ff">software · produto · design</text>
-  <text x="80" y="306" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#9db9dd">Engenharia de Software · GSOF/Câmara de Goiânia</text>
-  <text x="938" y="210" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="900" letter-spacing="-3" fill="#ffffff">LR<tspan fill="#2f7bff">®</tspan></text>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <circle cx="1040" cy="-70" r="250" fill="#1d6fe0" opacity=".28"/>
+    <circle cx="1120" cy="330" r="190" fill="#38bdf8" opacity=".14"/>
+    <g fill="#7dd3fc" opacity=".5"><circle cx="690" cy="58" r="3"/><circle cx="760" cy="112" r="2"/><circle cx="650" cy="238" r="2.5"/><circle cx="835" cy="42" r="2"/><circle cx="580" cy="82" r="2"/></g>
+    <ellipse cx="955" cy="170" rx="205" ry="92" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 9" opacity=".65" transform="rotate(-18 955 170)"/>
+    <circle cx="1132" cy="105" r="9" fill="#38bdf8"/><circle cx="1132" cy="105" r="18" fill="none" stroke="#7dd3fc" opacity=".6"/>
+    <text x="790" y="218" font-family="ui-monospace,Consolas,monospace" font-size="150" font-weight="700" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".9">&lt;/&gt;</text>
+    <text x="978" y="292" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="900" letter-spacing="-2" fill="#fff">LR<tspan fill="#38bdf8">®</tspan></text>
+    <rect x="72" y="58" width="54" height="6" rx="3" fill="url(#line)"/>
+    <text x="72" y="108" font-family="ui-monospace,Consolas,monospace" font-size="23" letter-spacing="3" fill="#7dd3fc">&lt;oi, eu sou /&gt;</text>
+    <text x="68" y="196" font-family="Arial,Helvetica,sans-serif" font-size="96" font-weight="900" letter-spacing="-3" fill="#fff">Luis Renato</text>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="21" fill="#dbeafe">
+      <rect x="72" y="226" width="142" height="42" rx="21" fill="#ffffff" opacity=".1"/><text x="96" y="254">software</text>
+      <rect x="228" y="226" width="132" height="42" rx="21" fill="#ffffff" opacity=".1"/><text x="254" y="254">produto</text>
+      <rect x="374" y="226" width="118" height="42" rx="21" fill="#ffffff" opacity=".1"/><text x="402" y="254">design</text>
+    </g>
+    <text x="72" y="310" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#a9c6ea">Engenharia de Software · GSOF/Câmara de Goiânia</text>
+  </g>
 </svg>
