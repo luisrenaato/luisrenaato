@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=25" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=26" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
@@ -23,19 +23,24 @@ Sou o Luis, de Goiânia, no 2º período de Engenharia de Software. Meu forte é
 
 ## 🚀 Projetos
 
-**01 · [Rookie Rocket](https://github.com/tulioamaral123/roockie-rocket)** — jogo de planejamento de missão espacial: aprender design de missão tentando sobreviver a ela. 1º lugar no NASA Space Apps Goiânia, Global Nominee.
+### [Rookie Rocket](https://github.com/tulioamaral123/roockie-rocket)
+Jogo de planejamento de missão espacial: aprender design de missão tentando sobreviver a ela. **1º lugar no NASA Space Apps Goiânia · Global Nominee.**
 `NASA Space Apps` · `game design` · `produto`
 
-**02 · [Grão a Grão](https://github.com/luisrenaato/grao-a-grao)** — captação de doações de alimentos com transparência na cadeia, para orfanatos e lares de idosos.
+### [Grão a Grão](https://github.com/luisrenaato/grao-a-grao)
+Captação de doações de alimentos com transparência na cadeia, para orfanatos e lares de idosos.
 `impacto social` · `web` · `transparência`
 
-**03 · [Synth — Libras ao Vivo](https://luisrenaato.github.io/Portifolio/)** — reconhecimento do alfabeto de Libras pela câmera, 27 letras (A–Z + Ç).
+### [Synth — Libras ao Vivo](https://luisrenaato.github.io/Portifolio/)
+Reconhecimento do alfabeto de Libras pela câmera, 27 letras (A–Z + Ç).
 `visão computacional` · `acessibilidade` · `IA`
 
-**04 · [BoviTech](https://github.com/luisrenaato/BoviTech)** — dashboard de dados de pesquisa bovina: formulário, planilha e painel visual do rebanho.
+### [BoviTech](https://github.com/luisrenaato/BoviTech)
+Dashboard de dados de pesquisa bovina: formulário, planilha e painel visual do rebanho.
 `dashboard` · `dados` · `visualização`
 
-**05 · [Covil Dev](https://github.com/luisrenaato/covil-dev)** — plataforma de estudos de programação com trilha, exercícios, flashcards e o Caco, agente de IA.
+### [Covil Dev](https://github.com/luisrenaato/covil-dev)
+Plataforma de estudos de programação com trilha, exercícios, flashcards e o Caco, agente de IA.
 `educação` · `front-end` · `agente de IA`
 
 ## 💻 Linguagens & Ferramentas
@@ -54,7 +59,7 @@ Sou o Luis, de Goiânia, no 2º período de Engenharia de Software. Meu forte é
 </p>
 
 <p align="center">
-  <img src="assets/foguete-ascii.gif?v=25" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
+  <img src="assets/foguete-ascii.gif?v=26" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
 </p>
 
 <p align="center"><i>"Transformando aprendizado em projetos."</i></p>
