@@ -1,124 +1,142 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Luis Renato — software, produto e design">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050d1d"/><stop offset=".5" stop-color="#0a2450"/><stop offset="1" stop-color="#1e40af"/>
+      <stop offset="0" stop-color="#020617"/><stop offset=".55" stop-color="#071633"/><stop offset="1" stop-color="#0b2a63"/>
     </linearGradient>
     <radialGradient id="halo" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity=".30"/>
-      <stop offset=".6" stop-color="#2563eb" stop-opacity=".12"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".28"/>
+      <stop offset=".6" stop-color="#2563eb" stop-opacity=".10"/>
       <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset=".3" stop-color="#bae6fd" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#a5f3fc" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="line" x1="0" x2="1">
-      <stop offset="0" stop-color="#38bdf8"/><stop offset=".7" stop-color="#3b82f6"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
-    </linearGradient>
     <linearGradient id="comet" x1="0" x2="1">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset=".45" stop-color="#38bdf8" stop-opacity=".45"/>
-      <stop offset=".85" stop-color="#bae6fd" stop-opacity=".95"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#22d3ee" stop-opacity=".45"/>
+      <stop offset=".85" stop-color="#cffafe" stop-opacity=".95"/>
       <stop offset="1" stop-color="#ffffff"/>
-    </linearGradient>
-    <linearGradient id="cometSoft" x1="0" x2="1">
-      <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
-      <stop offset="1" stop-color="#60a5fa" stop-opacity=".35"/>
     </linearGradient>
     <linearGradient id="cometLeft" x1="0" x2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset=".15" stop-color="#bae6fd" stop-opacity=".95"/>
-      <stop offset=".55" stop-color="#38bdf8" stop-opacity=".45"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".15" stop-color="#cffafe" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#22d3ee" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="380" rx="28"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity=".18"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="380" rx="24"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
     <rect width="1200" height="380" fill="url(#bg)"/>
-    <circle cx="1005" cy="140" r="270" fill="url(#halo)"/>
-    <circle cx="90" cy="400" r="240" fill="#2563eb" opacity=".10"/>
-    <ellipse cx="1060" cy="404" rx="330" ry="120" fill="#ffffff" opacity=".03"/>
+    <circle cx="1010" cy="128" r="280" fill="url(#halo)"/>
+    <circle cx="60" cy="390" r="250" fill="#1d4ed8" opacity=".12"/>
 
-    <!-- estrelas discretas, mexendo pouco e suave -->
-    <g fill="#bae6fd">
-      <animateTransform attributeName="transform" type="translate" values="0 0;7 -5;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="10s" repeatCount="indefinite"/>
-      <circle cx="96" cy="56" r="2.6"><animate attributeName="opacity" values=".9;.25;.9" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="252" cy="38" r="1.8" opacity=".55"/>
-      <circle cx="430" cy="70" r="1.6" opacity=".4"/>
-      <circle cx="648" cy="50" r="2.6"><animate attributeName="opacity" values=".25;.9;.25" dur="5s" repeatCount="indefinite"/></circle>
-      <circle cx="782" cy="112" r="1.8" opacity=".5"/>
-      <circle cx="540" cy="330" r="1.8" opacity=".4"/>
-      <circle cx="1092" cy="60" r="2.2"><animate attributeName="opacity" values=".8;.2;.8" dur="4.6s" repeatCount="indefinite"/></circle>
-      <circle cx="1150" cy="150" r="1.6" opacity=".45"/>
-      <path d="M716 268 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 Z" opacity=".7">
-        <animate attributeName="opacity" values=".25;.85;.25" dur="5.4s" repeatCount="indefinite"/>
+    <!-- quarto / wired: grade, cabos e nós -->
+    <g stroke="#38bdf8" opacity=".13">
+      <path d="M0 318 H1200 M0 342 H1200 M0 368 H1200" fill="none"/>
+      <path d="M120 380 L430 300 M360 380 L560 300 M620 380 L700 300 M900 380 L850 300 M1140 380 L1000 300" fill="none"/>
+    </g>
+    <g fill="none" stroke="#22d3ee" stroke-width="2" opacity=".38">
+      <path d="M-20 58 C220 8 360 96 610 52 C840 12 1010 84 1220 34">
+        <animate attributeName="stroke-dasharray" values="2 10;12 4;2 10" dur="7s" repeatCount="indefinite"/>
       </path>
+      <path d="M700 380 C760 300 690 250 790 196 C880 148 940 210 1040 168" opacity=".55"/>
+      <path d="M30 380 C90 318 42 292 118 252" opacity=".45"/>
+    </g>
+    <g fill="#67e8f9">
+      <circle cx="610" cy="52" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="790" cy="196" r="3.5"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="118" cy="252" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="3.8s" repeatCount="indefinite"/></circle>
     </g>
 
-    <text x="76" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" letter-spacing="5" fill="#7dd3fc">&lt;oi, eu sou /&gt;</text>
-    <text x="72" y="200" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="99" font-weight="900" letter-spacing="-3" fill="#ffffff">Luis Renato</text>
-    <!-- cometa embaixo do nome, indo pra esquerda e deixando rastro -->
-    <path d="M612 238 C460 246 260 244 98 234" fill="none" stroke="url(#cometLeft)" stroke-width="3" stroke-linecap="round" opacity=".5"/>
-    <path d="M612 226 C460 216 260 218 96 229 C260 237 460 236 612 233 Z" fill="url(#cometLeft)" opacity=".55"/>
-    <path d="M612 227 C460 219 260 220 96 230 C260 235 460 234 612 232 Z" fill="url(#cometLeft)"/>
-    <g fill="#e0f2fe">
-      <circle cx="470" cy="226" r="2.2"><animate attributeName="opacity" values=".15;.9;.15" dur="3s" repeatCount="indefinite"/></circle>
-      <circle cx="340" cy="228" r="2"><animate attributeName="opacity" values=".9;.15;.9" dur="3s" begin=".7s" repeatCount="indefinite"/></circle>
-      <circle cx="214" cy="230" r="2.2"><animate attributeName="opacity" values=".15;.9;.15" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <!-- estrelas / poeira de CRT mexendo pouco -->
+    <g fill="#cffafe">
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -4;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="10s" repeatCount="indefinite"/>
+      <circle cx="96" cy="56" r="2.4"><animate attributeName="opacity" values=".9;.25;.9" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="40" r="1.7" opacity=".5"/>
+      <circle cx="500" cy="76" r="1.5" opacity=".4"/>
+      <circle cx="672" cy="44" r="2.4"><animate attributeName="opacity" values=".25;.9;.25" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="1096" cy="58" r="2"><animate attributeName="opacity" values=".8;.2;.8" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1152" cy="150" r="1.5" opacity=".45"/>
     </g>
-    <circle cx="94" cy="231" r="27" fill="url(#glow)">
-      <animate attributeName="r" values="23;31;23" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3s" repeatCount="indefinite"/>
+
+    <text x="76" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" letter-spacing="4" fill="#67e8f9">present day // present time</text>
+    <!-- nome sólido, sombra cyber azul -->
+    <text x="76" y="190" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="99" font-weight="900" letter-spacing="-3" fill="#0891b2" opacity=".55">Luis Renato</text>
+    <text x="72" y="186" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="99" font-weight="900" letter-spacing="-3" fill="#ffffff">Luis Renato</text>
+    <text x="682" y="186" font-family="ui-monospace, Menlo, monospace" font-size="64" font-weight="700" fill="#22d3ee">_<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.1s" repeatCount="indefinite"/></text>
+    <!-- cometa embaixo do nome, indo pra esquerda -->
+    <path d="M612 224 C460 214 260 216 96 227 C260 235 460 234 612 231 Z" fill="url(#cometLeft)" opacity=".55"/>
+    <path d="M612 225 C460 217 260 218 96 228 C260 233 460 232 612 230 Z" fill="url(#cometLeft)"/>
+    <circle cx="94" cy="229" r="26" fill="url(#glow)">
+      <animate attributeName="r" values="22;30;22" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <path d="M94 214 l2.8 12.2 12.2 2.8 -12.2 2.8 -2.8 12.2 -2.8 -12.2 -12.2 -2.8 12.2 -2.8 Z" fill="#ffffff" opacity=".9">
-      <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="94" cy="231" r="6.5" fill="#ffffff"/>
+    <circle cx="94" cy="229" r="6" fill="#ffffff"/>
     <circle r="4.5" fill="#ffffff">
-      <animateMotion dur="4.5s" repeatCount="indefinite" path="M612 230 C460 222 260 224 96 231"/>
+      <animateMotion dur="4.5s" repeatCount="indefinite" path="M612 228 C460 220 260 222 96 229"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="4.5s" repeatCount="indefinite"/>
     </circle>
-    <circle r="3" fill="#bae6fd">
-      <animateMotion dur="4.5s" begin="1.1s" repeatCount="indefinite" path="M612 230 C460 222 260 224 96 231"/>
-      <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.15;.85;1" dur="4.5s" begin="1.1s" repeatCount="indefinite"/>
-    </circle>
-    <text x="76" y="290" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" letter-spacing=".5" fill="#dbeafe">software · produto · design</text>
 
-    <!-- LR® flutuando, cometa caindo por baixo -->
+    <text x="76" y="284" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" letter-spacing=".5" fill="#dbeafe">software · produto · design</text>
+    <text x="78" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="2" fill="#7dd3fc" opacity=".8">wired_//goiania</text>
+
+    <!-- LR® flutuando, cometa entrando por baixo -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="888 104;888 96;888 104" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="6s" repeatCount="indefinite"/>
-      <ellipse cx="128" cy="198" rx="96" ry="9" fill="#020617" opacity=".16"/>
-      <text x="2" y="112" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="128" font-weight="900" letter-spacing="-3" fill="#020617" opacity=".45">LR</text>
-      <text x="0" y="108" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="128" font-weight="900" letter-spacing="-3" fill="#ffffff">LR<tspan fill="#38bdf8" font-size="44" dy="-66">®</tspan></text>
-
-      <!-- rastro secundário, mais baixo e suave -->
-      <path d="M-44 168 C42 128 140 126 224 164" fill="none" stroke="url(#cometSoft)" stroke-width="3" stroke-linecap="round"/>
-      <!-- cauda principal afunilada: forma preenchida, grossa na cabeça e fina no fim -->
-      <path d="M-46 146 C40 100 142 98 228 142 C144 112 44 116 -46 150 Z" fill="url(#comet)" opacity=".55"/>
-      <path d="M-46 147 C40 104 142 102 228 143 C146 116 46 120 -46 149 Z" fill="url(#comet)"/>
-      <g fill="#e0f2fe">
-        <circle cx="28" cy="124" r="2.4"><animate attributeName="opacity" values=".15;.95;.15" dur="3s" repeatCount="indefinite"/></circle>
-        <circle cx="100" cy="113" r="2"><animate attributeName="opacity" values=".95;.15;.95" dur="3s" begin=".7s" repeatCount="indefinite"/></circle>
-        <circle cx="166" cy="119" r="2.4"><animate attributeName="opacity" values=".15;.95;.15" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
-      </g>
-      <!-- cabeça do cometa: halo + núcleo + estrela -->
-      <circle cx="228" cy="143" r="34" fill="url(#glow)">
-        <animate attributeName="r" values="29;38;29" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="884 92;884 84;884 92" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="6s" repeatCount="indefinite"/>
+      <ellipse cx="128" cy="188" rx="96" ry="9" fill="#020617" opacity=".22"/>
+      <text x="3" y="111" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="128" font-weight="900" letter-spacing="-3" fill="#0891b2" opacity=".5">LR</text>
+      <text x="0" y="108" font-family="Archivo, Arial, Helvetica, sans-serif" font-size="128" font-weight="900" letter-spacing="-3" fill="#ffffff">LR<tspan fill="#22d3ee" font-size="44" dy="-66">®</tspan></text>
+      <path d="M-46 144 C40 100 142 98 228 142 C144 112 44 116 -46 148 Z" fill="url(#comet)" opacity=".55"/>
+      <path d="M-46 145 C40 104 142 102 228 143 C146 116 46 120 -46 147 Z" fill="url(#comet)"/>
+      <circle cx="228" cy="143" r="33" fill="url(#glow)">
+        <animate attributeName="r" values="28;37;28" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3s" repeatCount="indefinite"/>
       </circle>
-      <path d="M228 122 l3.4 14.6 14.6 3.4 -14.6 3.4 -3.4 14.6 -3.4 -14.6 -14.6 -3.4 14.6 -3.4 Z" fill="#ffffff" opacity=".9">
-        <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
-      </path>
-      <circle cx="228" cy="143" r="7.5" fill="#ffffff"/>
+      <circle cx="228" cy="143" r="7" fill="#ffffff"/>
       <circle r="4.5" fill="#ffffff">
-        <animateMotion dur="6s" repeatCount="indefinite" path="M-46 148 C40 104 142 102 228 143"/>
+        <animateMotion dur="6s" repeatCount="indefinite" path="M-46 146 C40 104 142 102 228 143"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="6s" repeatCount="indefinite"/>
       </circle>
-      <circle r="3" fill="#bae6fd">
-        <animateMotion dur="6s" begin="1.4s" repeatCount="indefinite" path="M-46 148 C40 104 142 102 228 143"/>
-        <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.15;.85;1" dur="6s" begin="1.4s" repeatCount="indefinite"/>
-      </circle>
     </g>
+
+    <!-- player Y2K estilo Winamp -->
+    <g transform="translate(842 258)">
+      <rect width="306" height="92" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity=".65"/>
+      <rect width="306" height="24" rx="8" fill="#164e8a"/>
+      <rect y="16" width="306" height="8" fill="#164e8a"/>
+      <circle cx="15" cy="12" r="4" fill="#67e8f9"/>
+      <text x="27" y="17" font-family="ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#e0f2fe">LRAMP_2.95</text>
+      <text x="238" y="17" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#a5f3fc">- □ ×</text>
+      <rect x="12" y="34" width="150" height="30" fill="#020617" stroke="#155e75"/>
+      <g fill="#22d3ee">
+        <rect x="20" y="50" width="7" height="10"><animate attributeName="height" values="10;20;7;16;10" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="50;40;53;44;50" dur="1.2s" repeatCount="indefinite"/></rect>
+        <rect x="32" y="44" width="7" height="16"><animate attributeName="height" values="16;8;22;11;16" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="44;52;38;49;44" dur="1s" repeatCount="indefinite"/></rect>
+        <rect x="44" y="52" width="7" height="8"><animate attributeName="height" values="8;18;12;21;8" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="52;42;48;39;52" dur="1.4s" repeatCount="indefinite"/></rect>
+        <rect x="56" y="42" width="7" height="18"><animate attributeName="height" values="18;10;16;7;18" dur=".9s" repeatCount="indefinite"/><animate attributeName="y" values="42;50;44;53;42" dur=".9s" repeatCount="indefinite"/></rect>
+        <rect x="68" y="48" width="7" height="12"><animate attributeName="height" values="12;21;9;17;12" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="48;39;51;43;48" dur="1.1s" repeatCount="indefinite"/></rect>
+        <rect x="80" y="46" width="7" height="14"><animate attributeName="height" values="14;7;19;10;14" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="46;53;41;50;46" dur="1.3s" repeatCount="indefinite"/></rect>
+        <rect x="92" y="52" width="7" height="8"><animate attributeName="height" values="8;15;20;9;8" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="52;45;40;51;52" dur="1s" repeatCount="indefinite"/></rect>
+        <rect x="104" y="44" width="7" height="16"><animate attributeName="height" values="16;21;8;14;16" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="44;39;52;46;44" dur="1.25s" repeatCount="indefinite"/></rect>
+      </g>
+      <text x="122" y="55" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#a5f3fc">03:33</text>
+      <text x="176" y="48" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#bae6fd">luis_no_wired.mp3</text>
+      <path d="M178 58 h112" stroke="#164e63" stroke-width="4" stroke-linecap="round"/>
+      <path d="M178 58 h64" stroke="#22d3ee" stroke-width="4" stroke-linecap="round">
+        <animate attributeName="d" values="M178 58 h34;M178 58 h96;M178 58 h34" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <g fill="#e0f2fe">
+        <path d="M16 74 l12 6 -12 6 Z"/>
+        <rect x="38" y="74" width="4" height="12"/><rect x="46" y="74" width="4" height="12"/>
+        <rect x="62" y="74" width="11" height="11"/>
+      </g>
+      <text x="88" y="84" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7dd3fc">128kbps · stereo</text>
+    </g>
+
+    <rect width="1200" height="380" fill="url(#scan)" opacity=".55"/>
   </g>
-  <rect width="1200" height="380" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect width="1200" height="380" rx="24" fill="none" stroke="#67e8f9" stroke-opacity=".22"/>
 </svg>
