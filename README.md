@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=23" width="100%" alt="Luis Renato — software, produto e design">
+  <img src="assets/header.svg?v=24" width="100%" alt="Luis Renato — software, produto e design">
 </p>
 
 <h1 align="center">👨🏻‍💻 Luis Renato Silva Fernandes</h1>
@@ -54,7 +54,11 @@ Sou o Luis, de Goiânia, no 2º período de Engenharia de Software. Meu forte é
 </p>
 
 <p align="center">
-  <img src="assets/foguete-ascii.gif?v=23" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/foguete-ascii.gif?v=24">
+    <source media="(prefers-color-scheme: light)" srcset="assets/foguete-ascii-claro.gif?v=24">
+    <img src="assets/foguete-ascii.gif?v=24" width="600" alt="Foguete LR em ASCII animado voando entre estrelas">
+  </picture>
 </p>
 
 <p align="center"><i>"Transformando aprendizado em projetos."</i></p>
